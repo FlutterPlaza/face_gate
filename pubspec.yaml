@@ -1,0 +1,14 @@
+name: face_gate_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+
+workspace:
+  - packages/face_gate
+  - packages/face_gate_tflite
+  - packages/face_gate_coreml
+  - packages/face_gate_onnx
+  - packages/face_gate_mlkit
+  - packages/face_gate_cloud
+  - packages/face_gate_id_cloud

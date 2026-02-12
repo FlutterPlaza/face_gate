@@ -1,0 +1,31 @@
+name: face_gate
+repository: https://github.com/FlutterPlaza/face_gate
+
+packages:
+  - packages/**
+
+command:
+  version:
+    workspaces: true
+    linkToCommits: true
+  bootstrap:
+    usePubspecOverrides: true
+
+scripts:
+  analyze:
+    exec: dart analyze --fatal-infos
+    description: Run analyzer in all packages
+
+  test:
+    exec: flutter test
+    description: Run tests in all packages
+    packageFilters:
+      dirExists: test
+
+  format:
+    exec: dart format --set-exit-if-changed .
+    description: Check formatting
+
+  publish:dry:
+    exec: dart pub publish --dry-run
+    description: Dry-run publish for all packages

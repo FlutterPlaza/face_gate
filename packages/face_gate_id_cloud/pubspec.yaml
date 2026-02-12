@@ -1,0 +1,25 @@
+name: face_gate_id_cloud
+description: FaceGate Cloud ID verification provider. Document scanning, OCR, and face matching via FaceGate Cloud API.
+version: 0.1.0
+homepage: https://facegate.dev
+repository: https://github.com/FlutterPlaza/face_gate/tree/main/packages/face_gate_id_cloud
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  face_gate:
+    path: ../face_gate
+  face_gate_cloud:
+    path: ../face_gate_cloud
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+resolution: workspace

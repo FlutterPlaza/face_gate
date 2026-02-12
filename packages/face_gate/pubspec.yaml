@@ -1,0 +1,24 @@
+name: face_gate
+description: Drop-in face age verification for Flutter. Provider-agnostic, multi-platform, compliant by default.
+version: 0.1.0
+homepage: https://github.com/FlutterPlaza/face_gate
+repository: https://github.com/FlutterPlaza/face_gate/tree/main/packages/face_gate
+issue_tracker: https://github.com/FlutterPlaza/face_gate/issues
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.11.0
+  plugin_platform_interface: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  mocktail: ^1.0.0
+
+resolution: workspace
