@@ -11,20 +11,22 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  face_gate:
-    path: ../face_gate
+  face_gate: ^0.1.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
+  mocktail: ^1.0.0
 
 flutter:
   plugin:
     platforms:
       ios:
         pluginClass: FaceGateCoremlPlugin
+        sharedDarwinSource: true
       macos:
         pluginClass: FaceGateCoremlPlugin
+        sharedDarwinSource: true
 
 resolution: workspace

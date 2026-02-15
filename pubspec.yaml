@@ -12,3 +12,4 @@ workspace:
   - packages/face_gate_mlkit
   - packages/face_gate_cloud
   - packages/face_gate_id_cloud
+  - packages/face_gate/example

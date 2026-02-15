@@ -30,5 +30,8 @@ class OnnxAgeProvider implements AgeEstimationProvider {
   }
 
   @override
+  Future<LivenessResult?> checkLiveness(FaceImage image) async => null;
+
+  @override
   Future<void> dispose() async {}
 }

@@ -11,8 +11,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  face_gate:
-    path: ../face_gate
+  face_gate: ^0.1.0
   google_mlkit_face_detection: ^0.12.0
 
 dev_dependencies:

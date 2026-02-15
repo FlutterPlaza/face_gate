@@ -1,0 +1,27 @@
+Age Estimation Model (model_age_nonq.tflite)
+=============================================
+
+Original model by shubham0204
+Source: https://github.com/shubham0204/Age-Gender_Estimation_TF-Android
+License: Apache License 2.0
+
+Copyright 2021 shubham0204
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Model Details:
+- Input: Float32 [1, 200, 200, 3] (normalized to [-1, 1])
+- Output: Float32 [1, 1] (age / 116)
+- To get predicted age: output × 116
+- Approximate MAE: ~2.4 years
+- Size: ~10 MB

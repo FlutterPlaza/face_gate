@@ -11,10 +11,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  face_gate:
-    path: ../face_gate
-  face_gate_cloud:
-    path: ../face_gate_cloud
+  face_gate: ^0.1.0
+  face_gate_cloud: ^0.1.0
   http: ^1.2.0
 
 dev_dependencies:

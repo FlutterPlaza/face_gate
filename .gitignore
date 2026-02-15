@@ -27,7 +27,23 @@ build/
 .fvmrc
 
 # Private plans
+plan/private
 plan/private/
+
+# iOS/macOS build artifacts
+**/Podfile.lock
+**/Pods/
+**/.symlinks/
+**/Flutter/Generated.xcconfig
+**/Flutter/flutter_export_environment.sh
+**/Flutter/Flutter.podspec
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/GeneratedPluginRegistrant.*
+
+# Python
+tools/.venv/
+__pycache__/
 
 # Environment
 .env

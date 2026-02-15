@@ -8,8 +8,7 @@ command:
   version:
     workspaces: true
     linkToCommits: true
-  bootstrap:
-    usePubspecOverrides: true
+  bootstrap: {}
 
 scripts:
   analyze:

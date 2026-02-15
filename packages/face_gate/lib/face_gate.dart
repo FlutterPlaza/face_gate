@@ -3,7 +3,7 @@
 /// Supports face-only age estimation and optional ID document + face
 /// verification. Provider-agnostic: swap between on-device and cloud
 /// models with a single line.
-library face_gate;
+library;
 
 // Core
 export 'src/core/age_estimation_provider.dart';
@@ -21,7 +21,12 @@ export 'src/core/id_verification_result.dart';
 export 'src/widget/age_gate_widget.dart';
 export 'src/widget/age_gate_theme.dart';
 export 'src/widget/consent_dialog.dart';
+export 'src/widget/face_overlay_painter.dart';
 export 'src/widget/id_verification_flow.dart';
 
 // API
 export 'src/api/face_gate_api.dart';
+
+// Utils
+export 'src/utils/audit_logger.dart';
+export 'src/utils/image_utils.dart';

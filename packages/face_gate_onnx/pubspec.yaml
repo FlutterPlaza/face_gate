@@ -11,9 +11,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  face_gate:
-    path: ../face_gate
-  onnxruntime: ^1.17.0
+  face_gate: ^0.1.0
+  onnxruntime: ^1.4.0
 
 dev_dependencies:
   flutter_test:

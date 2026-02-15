@@ -1,0 +1,24 @@
+name: face_gate_example
+description: Example app demonstrating face_gate age verification.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  face_gate: ^0.1.0
+  face_gate_tflite: ^0.1.0
+  face_gate_coreml: ^0.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+resolution: workspace
